@@ -1,0 +1,23 @@
+RPLearn/
+├── main/
+│   └── main.cpp            # Program utama (banner, menu utama, navigasi)
+├── Login/
+│   ├── auth.h              # Deklarasi login() dan signIn()
+│   ├── login.cpp           # Proses login
+│   └── signin.cpp          # Proses pendaftaran akun
+├── user/
+│   ├── user.h              # Deklarasi fitur user
+│   ├── user.cpp            # Beranda user
+│   ├── modul.cpp           # Modul pembelajaran
+│   ├── quiz.cpp            # Quiz
+│   └── roadmap.cpp         # Roadmap karir
+├── utils/
+│   ├── utils.h             # Deklarasi fungsi bantu dan kode warna
+│   └── utils.cpp           # Banner, header, pesan error, input angka
+├── data/
+│   ├── users.txt           # username:password (penyimpanan sederhana)
+│   ├── materi.txt          # id|judul|deskripsi|isi (tanda ~ menjadi baris baru)
+│   └── quiz.txt            # id|soal|A|B|C|D|jawaban
+├── .vscode/tasks.json      # Build semua file -> RPLearn.exe
+└── Makefile                # Alternatif build lewat terminal
+
